@@ -10,7 +10,7 @@ import html
 import io
 
 # ==================== НАСТРОЙКИ ====================
-TOKEN = "MTAwMDQwNTk3OTAyMzM2MQ.ssc7ahTXEivNE0EIy_fJ-oaINF_u5cdsAK-s9EzD8jU"
+TOKEN = "ТОКЕН"
 ALLOWED_ROLE_NAMES = ["Администратор", "Модератор Сервера"]
 SUPPORT_ROLE_NAMES = ["Администратор", "Модератор Сервера"]
 TICKET_CATEGORY_NAME = "Тикеты"
@@ -1412,4 +1412,4 @@ async def on_app_command_error(interaction: lolka.Interaction, error: app_comman
         await send(f"❌ Ошибка: {error}")
 
 # ==================== ЗАПУСК ====================
-bot.run("MTAwMDQwNTk3OTAyMzM2MQ.ssc7ahTXEivNE0EIy_fJ-oaINF_u5cdsAK-s9EzD8jU")
+bot.run("ТОКЕН")
